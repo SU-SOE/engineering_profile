@@ -10,7 +10,7 @@ id: node.stanford_news.su_soe_mag_collection
 field_name: su_soe_mag_collection
 entity_type: node
 bundle: stanford_news
-label: 'Article Collection'
+label: 'Series / Collection'
 description: 'If this article is part of a collection series, pick it here.'
 required: false
 translatable: false

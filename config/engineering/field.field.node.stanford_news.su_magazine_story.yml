@@ -9,8 +9,8 @@ id: node.stanford_news.su_magazine_story
 field_name: su_magazine_story
 entity_type: node
 bundle: stanford_news
-label: 'Magazine Story'
-description: 'If this option is selected, this content will be treated as a Magazine story.  If it is not, it will be treated as a normal news story.'
+label: 'Show in News listings'
+description: 'Uncheck to keep this article out of /news, topic, department and collection listings'
 required: false
 translatable: false
 default_value:
