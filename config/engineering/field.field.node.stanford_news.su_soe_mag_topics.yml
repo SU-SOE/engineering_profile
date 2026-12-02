@@ -11,7 +11,7 @@ field_name: su_soe_mag_topics
 entity_type: node
 bundle: stanford_news
 label: 'News Section Topics'
-description: 'Select the topics that apply to this article. These topics appear in the News menu’s Topics dropdown, determine which /news/topic/… pages list the article, and appear as tags on article cards.'
+description: 'Choose topic tags for this article’s cards. When the article is included in News listings, it appears on the corresponding /news/topic/… pages. Readers can browse topics from the News menu’s Topics dropdown.'
 required: false
 translatable: false
 default_value: {  }
