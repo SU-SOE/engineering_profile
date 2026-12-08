@@ -11,6 +11,19 @@ h5 {
   font-family: $roboto-slab;
 }
 
+.su-cta-list-paragraph .su-cta-list-paragraph__header {
+  > h2,
+  > h3,
+  > h4,
+  > .su-font-splash {
+    font-family: $roboto-slab;
+    font-size: inherit;
+    font-weight: $su-font-black;
+    letter-spacing: -0.016em;
+    margin-bottom: 0.83em; // Match the existing H2 spacing.
+  }
+}
+
 .su-wysiwyg-text {
   h1,
   h2,
