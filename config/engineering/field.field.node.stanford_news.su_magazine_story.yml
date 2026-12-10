@@ -10,7 +10,7 @@ field_name: su_magazine_story
 entity_type: node
 bundle: stanford_news
 label: 'Show in News listings'
-description: 'Uncheck to keep this article out of /news, topic, department and collection listings'
+description: 'Uncheck to keep this article out of /news, topic, department and collection listings.'
 required: false
 translatable: false
 default_value:
