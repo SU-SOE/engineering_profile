@@ -120,7 +120,7 @@
         "drupal/flat_taxonomy": "^2.0",
         "drupal/fontawesome": "^3.0",
         "drupal/google_analytics": "^4.0",
-        "drupal/google_tag": "^2.0",
+        "drupal/google_tag": "~2.0.9",
         "drupal/graphql_compose": "^3.0",
         "drupal/image_effects": "^5.0",
         "drupal/imagecache_external": "^3.0",
