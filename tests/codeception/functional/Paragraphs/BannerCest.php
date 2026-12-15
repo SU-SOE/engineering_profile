@@ -3,12 +3,16 @@
 use Codeception\Attribute as CodeceptionAttribute;
 use Faker\Factory;
 
+require_once __DIR__ . '/../DisableEditoria11yTrait.php';
+
 /**
  * Class BannerCest.
  */
 #[CodeceptionAttribute\Group('paragraphs')]
 #[CodeceptionAttribute\Group('banner')]
 class BannerCest {
+
+  use DisableEditoria11yTrait;
 
   /**
    * Faker service.
@@ -22,6 +26,13 @@ class BannerCest {
    */
   public function __construct() {
     $this->faker = Factory::create();
+  }
+
+  /**
+   * Uninstall Editoria11y so its overlay does not intercept clicks.
+   */
+  public function _before(FunctionalTester $I) {
+    $this->disableEditoria11y($I);
   }
 
   /**

@@ -3,11 +3,15 @@
 use Codeception\Attribute as CodeceptionAttribute;
 use Faker\Factory;
 
+require_once __DIR__ . '/../DisableEditoria11yTrait.php';
+
 /**
  * Test for the basic page content type.
  */
 #[CodeceptionAttribute\Group('basic-page')]
 class BasicPageParagraphsCest {
+
+  use DisableEditoria11yTrait;
 
   /**
    * Faker service.
@@ -21,6 +25,13 @@ class BasicPageParagraphsCest {
    */
   public function __construct() {
     $this->faker = Factory::create();
+  }
+
+  /**
+   * Uninstall Editoria11y so its overlay does not intercept clicks.
+   */
+  public function _before(FunctionalTester $I) {
+    $this->disableEditoria11y($I);
   }
 
   /**
