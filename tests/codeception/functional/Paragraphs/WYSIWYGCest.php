@@ -3,7 +3,7 @@
 use Codeception\Attribute as CodeceptionAttribute;
 use Faker\Factory;
 
-require_once __DIR__ . '/../DisableEditoria11yTrait.php';
+require_once __DIR__ . '/../traits/DisableEditoria11yTrait.php';
 
 /**
  * Class WYSIWYGCest.
