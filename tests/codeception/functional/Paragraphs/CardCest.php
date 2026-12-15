@@ -3,7 +3,7 @@
 use Codeception\Attribute as CodeceptionAttribute;
 use Faker\Factory;
 
-require_once __DIR__ . '/../traits/DisableEditoria11yTrait.php';
+require_once __DIR__ . '/../traits/DisableEditoria11yCheckerTrait.php';
 
 /**
  * Card paragraph tests.
@@ -12,7 +12,7 @@ require_once __DIR__ . '/../traits/DisableEditoria11yTrait.php';
 #[CodeceptionAttribute\Group('card')]
 class CardCest {
 
-  use DisableEditoria11yTrait;
+  use DisableEditoria11yCheckerTrait;
 
   /**
    * Faker service.
@@ -29,10 +29,10 @@ class CardCest {
   }
 
   /**
-   * Uninstall Editoria11y so its overlay does not intercept clicks.
+   * Stop the Editoria11y checker so its overlay does not intercept clicks.
    */
   public function _before(FunctionalTester $I) {
-    $this->disableEditoria11y($I);
+    $this->disableEditoria11yChecker($I);
   }
 
   /**
