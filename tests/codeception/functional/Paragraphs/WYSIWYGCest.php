@@ -3,12 +3,16 @@
 use Codeception\Attribute as CodeceptionAttribute;
 use Faker\Factory;
 
+require_once __DIR__ . '/../traits/DisableEditoria11yCheckerTrait.php';
+
 /**
  * Class WYSIWYGCest.
  */
 #[CodeceptionAttribute\Group('paragraphs')]
 #[CodeceptionAttribute\Group('wysiwyg')]
 class WYSIWYGCest {
+
+  use DisableEditoria11yCheckerTrait;
 
   /**
    * Faker service.
@@ -22,6 +26,13 @@ class WYSIWYGCest {
    */
   public function __construct() {
     $this->faker = Factory::create();
+  }
+
+  /**
+   * Stop the Editoria11y checker so its overlay does not intercept clicks.
+   */
+  public function _before(FunctionalTester $I) {
+    $this->disableEditoria11yChecker($I);
   }
 
   /**
