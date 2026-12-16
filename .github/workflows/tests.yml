@@ -21,8 +21,6 @@ jobs:
           MYSQL_USER: drupal
           MYSQL_PASSWORD: drupal
           MYSQL_ROOT_PASSWORD: drupal
-        ports:
-          - 33306:3306
         options: >
           --health-cmd="mysqladmin ping"
           --health-interval=10s
@@ -88,8 +86,6 @@ jobs:
           MYSQL_USER: drupal
           MYSQL_PASSWORD: drupal
           MYSQL_ROOT_PASSWORD: drupal
-        ports:
-          - 33306:3306
         options: >
           --health-cmd="mysqladmin ping"
           --health-interval=10s
