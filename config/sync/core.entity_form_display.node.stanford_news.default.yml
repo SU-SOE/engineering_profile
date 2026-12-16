@@ -87,11 +87,9 @@ third_party_settings:
     group_magazine_fields:
       children:
         - su_magazine_story
-        - su_magazine_issue
         - su_soe_mag_topics
         - su_soe_mag_collection
-        - su_mag_featured
-      label: 'Magazine Fields'
+      label: 'News Listing Options'
       region: content
       parent_name: ''
       weight: 6

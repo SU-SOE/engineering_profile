@@ -9,19 +9,6 @@ adding:
       - field.field.node.stanford_news.su_soe_mag_collection
       - field.field.node.stanford_news.su_soe_mag_topics
   content:
-    su_mag_featured:
-      type: boolean_checkbox
-      weight: 36
-      region: content
-      settings:
-        display_label: true
-      third_party_settings: {  }
-    su_magazine_issue:
-      type: options_select
-      weight: 33
-      region: content
-      settings: {  }
-      third_party_settings: {  }
     su_magazine_story:
       type: boolean_checkbox
       weight: 32
@@ -63,6 +50,9 @@ adding:
       region: content
       settings: {  }
       third_party_settings: {  }
+  hidden:
+    su_mag_featured: true
+    su_magazine_issue: true
 removing:
   dependencies:
     config:
