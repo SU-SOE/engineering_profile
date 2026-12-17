@@ -8,12 +8,17 @@
  * screen readers, but stanford_basic passes no props, so the Stanford global
  * footer links lost the " (link is external)" text that production (Decanter
  * global footer) provides. Pass it here to keep the same link names.
+ *
+ * The captured markup is rendered through '#markup' because the component's
+ * string prop only keeps Drupal markup objects as safe HTML. A plain Twig
+ * capture would be escaped and shown as literal tags.
  */
 #}
 {% extends "@stanford_basic/page.html.twig" %}
 
 {%- block block_footer -%}
   {% set external_link_text %}<span class="su-global-footer__link-a11y"> {{ '(link is external)'|t }}</span>{% endset %}
+  {%- set external_link_text = {'#markup': external_link_text}|render %}
   <footer id="footer" data-nosnippet>
     {{ page.footer }}
 
